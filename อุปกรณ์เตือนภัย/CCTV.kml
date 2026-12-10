@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="cctv" id="cctv">
+	<SimpleField name="รหัส" type="string"></SimpleField>
+	<SimpleField name="ชื่อสถานี" type="string"></SimpleField>
+	<SimpleField name="ประเภทการสำรวจ" type="string"></SimpleField>
+	<SimpleField name="แม่น้ำ/คลอง" type="string"></SimpleField>
+	<SimpleField name="ตำบล" type="string"></SimpleField>
+	<SimpleField name="อำเภอ" type="string"></SimpleField>
+	<SimpleField name="จังหวัด" type="string"></SimpleField>
+	<SimpleField name="ละติจูด" type="float"></SimpleField>
+	<SimpleField name="ลองจิจูด" type="float"></SimpleField>
+</Schema>
+<Folder><name>cctv</name>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#cctv">
+		<SimpleData name="รหัส">NAN01</SimpleData>
+		<SimpleData name="ชื่อสถานี">สะพานปอน</SimpleData>
+		<SimpleData name="ประเภทการสำรวจ">CCTV</SimpleData>
+		<SimpleData name="ตำบล">ปอน</SimpleData>
+		<SimpleData name="อำเภอ">ทุ่งช้าง</SimpleData>
+		<SimpleData name="จังหวัด">น่าน</SimpleData>
+		<SimpleData name="ละติจูด">19.5188</SimpleData>
+		<SimpleData name="ลองจิจูด">100.9274</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>100.9274,19.5188</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#cctv">
+		<SimpleData name="รหัส">NAN02</SimpleData>
+		<SimpleData name="ชื่อสถานี">สะพานข้ามโรงเรียนไตรเขต</SimpleData>
+		<SimpleData name="ประเภทการสำรวจ">CCTV</SimpleData>
+		<SimpleData name="ตำบล">นาไร่หลวง</SimpleData>
+		<SimpleData name="อำเภอ">สองแคว</SimpleData>
+		<SimpleData name="จังหวัด">น่าน</SimpleData>
+		<SimpleData name="ละติจูด">19.357</SimpleData>
+		<SimpleData name="ลองจิจูด">100.7066</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>100.7066,19.357</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#cctv">
+		<SimpleData name="รหัส">NAN03</SimpleData>
+		<SimpleData name="ชื่อสถานี">สะพานน้ำกอน</SimpleData>
+		<SimpleData name="ประเภทการสำรวจ">CCTV</SimpleData>
+		<SimpleData name="ตำบล">เชียงกลาง</SimpleData>
+		<SimpleData name="อำเภอ">เชียงกลาง</SimpleData>
+		<SimpleData name="จังหวัด">น่าน</SimpleData>
+		<SimpleData name="ละติจูด">19.2781</SimpleData>
+		<SimpleData name="ลองจิจูด">100.8634</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>100.8634,19.2781</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#cctv">
+		<SimpleData name="รหัส">NAN04</SimpleData>
+		<SimpleData name="ชื่อสถานี">สะพานสบยาว</SimpleData>
+		<SimpleData name="ประเภทการสำรวจ">CCTV</SimpleData>
+		<SimpleData name="ตำบล">ริม</SimpleData>
+		<SimpleData name="อำเภอ">ท่าวังผา</SimpleData>
+		<SimpleData name="จังหวัด">น่าน</SimpleData>
+		<SimpleData name="ละติจูด">19.1166</SimpleData>
+		<SimpleData name="ลองจิจูด">100.8032</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>100.8032,19.1166</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#cctv">
+		<SimpleData name="รหัส">NAN05</SimpleData>
+		<SimpleData name="ชื่อสถานี">สะพานบ้านดอนมูล หมู่ที่ 5</SimpleData>
+		<SimpleData name="ประเภทการสำรวจ">CCTV</SimpleData>
+		<SimpleData name="ตำบล">ศิลาเพชร</SimpleData>
+		<SimpleData name="อำเภอ">ปัว</SimpleData>
+		<SimpleData name="จังหวัด">น่าน</SimpleData>
+		<SimpleData name="ละติจูด">19.0875</SimpleData>
+		<SimpleData name="ลองจิจูด">100.9287</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>100.9287,19.0875</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#cctv">
+		<SimpleData name="รหัส">NAN06</SimpleData>
+		<SimpleData name="ชื่อสถานี">สะพานเมืองจังศรีสบยาวพัฒนา</SimpleData>
+		<SimpleData name="ประเภทการสำรวจ">CCTV</SimpleData>
+		<SimpleData name="ตำบล">เมืองจัง</SimpleData>
+		<SimpleData name="อำเภอ">ภูเพียง</SimpleData>
+		<SimpleData name="จังหวัด">น่าน</SimpleData>
+		<SimpleData name="ละติจูด">18.9025</SimpleData>
+		<SimpleData name="ลองจิจูด">100.7955</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>100.7955,18.9025</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#cctv">
+		<SimpleData name="รหัส">NAN07</SimpleData>
+		<SimpleData name="ชื่อสถานี">ใต้สะพานพัฒนาภาคเหนือ</SimpleData>
+		<SimpleData name="ประเภทการสำรวจ">CCTV</SimpleData>
+		<SimpleData name="ตำบล">ในเวียง</SimpleData>
+		<SimpleData name="อำเภอ">เมืองน่าน</SimpleData>
+		<SimpleData name="จังหวัด">น่าน</SimpleData>
+		<SimpleData name="ละติจูด">18.7751</SimpleData>
+		<SimpleData name="ลองจิจูด">100.7791</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>100.7791,18.7751</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#cctv">
+		<SimpleData name="รหัส">NAN08</SimpleData>
+		<SimpleData name="ชื่อสถานี">สะพานแม่น้ำสาบ้านวัวแดง</SimpleData>
+		<SimpleData name="ประเภทการสำรวจ">CCTV</SimpleData>
+		<SimpleData name="ตำบล">แม่สา</SimpleData>
+		<SimpleData name="อำเภอ">เวียงสา</SimpleData>
+		<SimpleData name="จังหวัด">น่าน</SimpleData>
+		<SimpleData name="ละติจูด">18.5833</SimpleData>
+		<SimpleData name="ลองจิจูด">100.717</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>100.717,18.5833</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#cctv">
+		<SimpleData name="รหัส">NAN09</SimpleData>
+		<SimpleData name="ชื่อสถานี">สะพานเวียงสาใหม่</SimpleData>
+		<SimpleData name="ประเภทการสำรวจ">CCTV</SimpleData>
+		<SimpleData name="ตำบล">กลางเวียง</SimpleData>
+		<SimpleData name="อำเภอ">เวียงสา</SimpleData>
+		<SimpleData name="จังหวัด">น่าน</SimpleData>
+		<SimpleData name="ละติจูด">18.5701</SimpleData>
+		<SimpleData name="ลองจิจูด">100.7554</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>100.7554,18.5701</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#cctv">
+		<SimpleData name="รหัส">NAN10</SimpleData>
+		<SimpleData name="ชื่อสถานี">สะพานร่วมใจสามัคคี</SimpleData>
+		<SimpleData name="ประเภทการสำรวจ">CCTV</SimpleData>
+		<SimpleData name="ตำบล">ดงพญา</SimpleData>
+		<SimpleData name="อำเภอ">บ่อเกลือ</SimpleData>
+		<SimpleData name="จังหวัด">น่าน</SimpleData>
+		<SimpleData name="ละติจูด">19.194</SimpleData>
+		<SimpleData name="ลองจิจูด">101.2034</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>101.2034,19.194</coordinates></Point>
+  </Placemark>
+</Folder>
+</Document></kml>

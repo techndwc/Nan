@@ -1,0 +1,614 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="warning_tower" id="warning_tower">
+	<SimpleField name="รหัส" type="string"></SimpleField>
+	<SimpleField name="field_2" type="string"></SimpleField>
+	<SimpleField name="สถานี" type="string"></SimpleField>
+	<SimpleField name="ตำบล" type="string"></SimpleField>
+	<SimpleField name="อำเภอ" type="string"></SimpleField>
+	<SimpleField name="จังหวัด" type="string"></SimpleField>
+	<SimpleField name="พิกัด Lat" type="float"></SimpleField>
+	<SimpleField name="พิกัด Long" type="float"></SimpleField>
+</Schema>
+<Folder><name>warning_tower</name>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#warning_tower">
+		<SimpleData name="รหัส">FG01</SimpleData>
+		<SimpleData name="field_2">หอเตือนภัย</SimpleData>
+		<SimpleData name="สถานี">บริเวณโรงเรียนสตรีศรีน่าน (ติดสะพานพัฒนาภาคเหนือ) </SimpleData>
+		<SimpleData name="ตำบล">ในเวียง</SimpleData>
+		<SimpleData name="อำเภอ">เมืองน่าน</SimpleData>
+		<SimpleData name="จังหวัด">น่าน</SimpleData>
+		<SimpleData name="พิกัด Lat">18.77527</SimpleData>
+		<SimpleData name="พิกัด Long">100.77906</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>100.77906,18.77527</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#warning_tower">
+		<SimpleData name="รหัส">FG02</SimpleData>
+		<SimpleData name="field_2">หอเตือนภัย</SimpleData>
+		<SimpleData name="สถานี">บริเวณศูนย์พัฒนาเด็กเล็กตำบลพระพุทธบาท</SimpleData>
+		<SimpleData name="ตำบล">พระพุทธบาท</SimpleData>
+		<SimpleData name="อำเภอ">เชียงกลาง</SimpleData>
+		<SimpleData name="จังหวัด">น่าน</SimpleData>
+		<SimpleData name="พิกัด Lat">19.27228</SimpleData>
+		<SimpleData name="พิกัด Long">100.8391</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>100.8391,19.27228</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#warning_tower">
+		<SimpleData name="รหัส">FG03</SimpleData>
+		<SimpleData name="field_2">หอเตือนภัย</SimpleData>
+		<SimpleData name="สถานี">ที่สาธารณะหมู่บ้าน</SimpleData>
+		<SimpleData name="ตำบล">ปัว</SimpleData>
+		<SimpleData name="อำเภอ">ปัว</SimpleData>
+		<SimpleData name="จังหวัด">น่าน</SimpleData>
+		<SimpleData name="พิกัด Lat">19.1872</SimpleData>
+		<SimpleData name="พิกัด Long">100.91402</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>100.91402,19.1872</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#warning_tower">
+		<SimpleData name="รหัส">FG04</SimpleData>
+		<SimpleData name="field_2">หอเตือนภัย</SimpleData>
+		<SimpleData name="สถานี">ที่สาธารณะบ้านท่าวังผา</SimpleData>
+		<SimpleData name="ตำบล">เทศบาลท่าวังผา</SimpleData>
+		<SimpleData name="อำเภอ">ท่าวังผา</SimpleData>
+		<SimpleData name="จังหวัด">น่าน</SimpleData>
+		<SimpleData name="พิกัด Lat">19.104</SimpleData>
+		<SimpleData name="พิกัด Long">100.80575</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>100.80575,19.104</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#warning_tower">
+		<SimpleData name="รหัส">FG05</SimpleData>
+		<SimpleData name="field_2">หอเตือนภัย</SimpleData>
+		<SimpleData name="สถานี">บริเวณหลัง อบต.ท่าน้าว </SimpleData>
+		<SimpleData name="ตำบล">ท่าน้าว</SimpleData>
+		<SimpleData name="อำเภอ">ภูเพียง</SimpleData>
+		<SimpleData name="จังหวัด">น่าน</SimpleData>
+		<SimpleData name="พิกัด Lat">18.73963</SimpleData>
+		<SimpleData name="พิกัด Long">100.76367</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>100.76367,18.73963</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#warning_tower">
+		<SimpleData name="รหัส">FG06</SimpleData>
+		<SimpleData name="field_2">หอเตือนภัย</SimpleData>
+		<SimpleData name="สถานี">สวนสาธารณะบ้านป่ากล้วย</SimpleData>
+		<SimpleData name="ตำบล">กลางเวียง</SimpleData>
+		<SimpleData name="อำเภอ">เวียงสา</SimpleData>
+		<SimpleData name="จังหวัด">น่าน</SimpleData>
+		<SimpleData name="พิกัด Lat">18.56844</SimpleData>
+		<SimpleData name="พิกัด Long">100.75622</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>100.75622,18.56844</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#warning_tower">
+		<SimpleData name="รหัส">FG09</SimpleData>
+		<SimpleData name="field_2">หอเตือนภัย</SimpleData>
+		<SimpleData name="สถานี">หน้าสุสานบ้านน้ำลัด หมู่ที่ 1</SimpleData>
+		<SimpleData name="ตำบล">นาปัง</SimpleData>
+		<SimpleData name="อำเภอ">ภูเพียง</SimpleData>
+		<SimpleData name="จังหวัด">น่าน</SimpleData>
+		<SimpleData name="พิกัด Lat">18.712917</SimpleData>
+		<SimpleData name="พิกัด Long">100.76203</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>100.76203,18.712917</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#warning_tower">
+		<SimpleData name="รหัส">FG07</SimpleData>
+		<SimpleData name="field_2">EVAC</SimpleData>
+		<SimpleData name="สถานี">สำนักงานป้องกันฯ จังหวัดน่าน</SimpleData>
+		<SimpleData name="ตำบล">ไชยสถาน</SimpleData>
+		<SimpleData name="อำเภอ">เมืองน่าน</SimpleData>
+		<SimpleData name="จังหวัด">น่าน</SimpleData>
+		<SimpleData name="พิกัด Lat">18.78906</SimpleData>
+		<SimpleData name="พิกัด Long">100.73725</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>100.73725,18.78906</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#warning_tower">
+		<SimpleData name="รหัส">FG08</SimpleData>
+		<SimpleData name="field_2">EVAC</SimpleData>
+		<SimpleData name="สถานี">สวท. จังหวัดน่าน</SimpleData>
+		<SimpleData name="ตำบล">ในเวียง</SimpleData>
+		<SimpleData name="อำเภอ">เมืองน่าน</SimpleData>
+		<SimpleData name="จังหวัด">น่าน</SimpleData>
+		<SimpleData name="พิกัด Lat">18.77819</SimpleData>
+		<SimpleData name="พิกัด Long">100.78092</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>100.78092,18.77819</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#warning_tower">
+		<SimpleData name="รหัส">AA15</SimpleData>
+		<SimpleData name="field_2">CSC</SimpleData>
+		<SimpleData name="สถานี">องค์การบริหารส่วนตำบลกองควาย</SimpleData>
+		<SimpleData name="ตำบล">กองควาย</SimpleData>
+		<SimpleData name="อำเภอ">เมืองน่าน</SimpleData>
+		<SimpleData name="จังหวัด">น่าน</SimpleData>
+		<SimpleData name="พิกัด Lat">18.68081</SimpleData>
+		<SimpleData name="พิกัด Long">100.75562</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>100.75562,18.68081</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#warning_tower">
+		<SimpleData name="รหัส">AAB6</SimpleData>
+		<SimpleData name="field_2">CSC</SimpleData>
+		<SimpleData name="สถานี">องค์การบริหารส่วนตำบลม่วงตี๊ด (ใหม่)</SimpleData>
+		<SimpleData name="ตำบล">ม่วงตึ๊ด</SimpleData>
+		<SimpleData name="อำเภอ">ภูเพียง</SimpleData>
+		<SimpleData name="จังหวัด">น่าน</SimpleData>
+		<SimpleData name="พิกัด Lat">18.75238</SimpleData>
+		<SimpleData name="พิกัด Long">100.77745</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>100.77745,18.75238</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#warning_tower">
+		<SimpleData name="รหัส">AA16</SimpleData>
+		<SimpleData name="field_2">CSC</SimpleData>
+		<SimpleData name="สถานี">องค์การบริหารส่วนตำบลศรีภูมิ</SimpleData>
+		<SimpleData name="ตำบล">ศรีภูมิ</SimpleData>
+		<SimpleData name="อำเภอ">ท่าวังผา</SimpleData>
+		<SimpleData name="จังหวัด">น่าน</SimpleData>
+		<SimpleData name="พิกัด Lat">19.05872</SimpleData>
+		<SimpleData name="พิกัด Long">100.79092</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>100.79092,19.05872</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#warning_tower">
+		<SimpleData name="รหัส">AA50</SimpleData>
+		<SimpleData name="field_2">CSC</SimpleData>
+		<SimpleData name="สถานี">องค์การบริหารส่วนตำบล บ่อเกลือใต้</SimpleData>
+		<SimpleData name="ตำบล">บ่อเกลือใต้</SimpleData>
+		<SimpleData name="อำเภอ">บ่อเกลือ</SimpleData>
+		<SimpleData name="จังหวัด">น่าน</SimpleData>
+		<SimpleData name="พิกัด Lat">19.07989</SimpleData>
+		<SimpleData name="พิกัด Long">101.15408</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>101.15408,19.07989</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#warning_tower">
+		<SimpleData name="รหัส">AA3E</SimpleData>
+		<SimpleData name="field_2">CSC</SimpleData>
+		<SimpleData name="สถานี">องค์การบริหารส่วนตำบล นาไร่หลวง</SimpleData>
+		<SimpleData name="ตำบล">นาไร่หลวง</SimpleData>
+		<SimpleData name="อำเภอ">สองแคว</SimpleData>
+		<SimpleData name="จังหวัด">น่าน</SimpleData>
+		<SimpleData name="พิกัด Lat">19.36711</SimpleData>
+		<SimpleData name="พิกัด Long">100.70078</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>100.70078,19.36711</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#warning_tower">
+		<SimpleData name="รหัส">AA4B</SimpleData>
+		<SimpleData name="field_2">CSC</SimpleData>
+		<SimpleData name="สถานี">องค์การบริหารส่วนตำบลงอบ </SimpleData>
+		<SimpleData name="ตำบล">งอบ</SimpleData>
+		<SimpleData name="อำเภอ">ทุ่งช้าง</SimpleData>
+		<SimpleData name="จังหวัด">น่าน</SimpleData>
+		<SimpleData name="พิกัด Lat">19.48285</SimpleData>
+		<SimpleData name="พิกัด Long">100.89725</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>100.89725,19.48285</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#warning_tower">
+		<SimpleData name="รหัส">AA3C</SimpleData>
+		<SimpleData name="field_2">CSC</SimpleData>
+		<SimpleData name="สถานี">องค์การบริหารส่วนตำบลปอน</SimpleData>
+		<SimpleData name="ตำบล">ปอน</SimpleData>
+		<SimpleData name="อำเภอ">ทุ่งช้าง</SimpleData>
+		<SimpleData name="จังหวัด">น่าน</SimpleData>
+		<SimpleData name="พิกัด Lat">19.51818</SimpleData>
+		<SimpleData name="พิกัด Long">100.92587</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>100.92587,19.51818</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#warning_tower">
+		<SimpleData name="รหัส">AB21</SimpleData>
+		<SimpleData name="field_2">CSC</SimpleData>
+		<SimpleData name="สถานี">อาคารป้องกันเทศบาลเมืองน่าน</SimpleData>
+		<SimpleData name="ตำบล">ในเวียง</SimpleData>
+		<SimpleData name="อำเภอ">เมืองน่าน</SimpleData>
+		<SimpleData name="จังหวัด">น่าน</SimpleData>
+		<SimpleData name="พิกัด Lat">18.78912</SimpleData>
+		<SimpleData name="พิกัด Long">100.77721</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>100.77721,18.78912</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#warning_tower">
+		<SimpleData name="รหัส">TC74</SimpleData>
+		<SimpleData name="field_2">หอกระจายข่าว</SimpleData>
+		<SimpleData name="สถานี">ประปาหมู่บ้านธงหลวง หมู่ 1</SimpleData>
+		<SimpleData name="ตำบล">กองควาย</SimpleData>
+		<SimpleData name="อำเภอ">เมืองน่าน</SimpleData>
+		<SimpleData name="จังหวัด">น่าน</SimpleData>
+		<SimpleData name="พิกัด Lat">18.70737</SimpleData>
+		<SimpleData name="พิกัด Long">100.76382</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>100.76382,18.70737</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#warning_tower">
+		<SimpleData name="รหัส">TC75</SimpleData>
+		<SimpleData name="field_2">หอกระจายข่าว</SimpleData>
+		<SimpleData name="สถานี">ที่ทำการผู้ใหญ่บ้าน น้ำครกใหม่ หมู่ 4</SimpleData>
+		<SimpleData name="ตำบล">กองควาย</SimpleData>
+		<SimpleData name="อำเภอ">เมืองน่าน</SimpleData>
+		<SimpleData name="จังหวัด">น่าน</SimpleData>
+		<SimpleData name="พิกัด Lat">18.67803</SimpleData>
+		<SimpleData name="พิกัด Long">100.75352</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>100.75352,18.67803</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#warning_tower">
+		<SimpleData name="รหัส">TC76</SimpleData>
+		<SimpleData name="field_2">หอกระจายข่าว</SimpleData>
+		<SimpleData name="สถานี">อาคารเอนกประสงค์บ้านน้ำครกเก่า หมู่ 5 </SimpleData>
+		<SimpleData name="ตำบล">กองควาย</SimpleData>
+		<SimpleData name="อำเภอ">เมืองน่าน</SimpleData>
+		<SimpleData name="จังหวัด">น่าน</SimpleData>
+		<SimpleData name="พิกัด Lat">18.686083</SimpleData>
+		<SimpleData name="พิกัด Long">100.76472</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>100.76472,18.686083</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#warning_tower">
+		<SimpleData name="รหัส">TC77</SimpleData>
+		<SimpleData name="field_2">หอกระจายข่าว</SimpleData>
+		<SimpleData name="สถานี">ที่ชุมชนบ้านนาผาใหม่ หมู่ 12</SimpleData>
+		<SimpleData name="ตำบล">กองควาย</SimpleData>
+		<SimpleData name="อำเภอ">เมืองน่าน</SimpleData>
+		<SimpleData name="จังหวัด">น่าน</SimpleData>
+		<SimpleData name="พิกัด Lat">18.69107</SimpleData>
+		<SimpleData name="พิกัด Long">100.75239</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>100.75239,18.69107</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#warning_tower">
+		<SimpleData name="รหัส">TC79</SimpleData>
+		<SimpleData name="field_2">หอกระจายข่าว</SimpleData>
+		<SimpleData name="สถานี">วัดป่าหัด หมู่ 1</SimpleData>
+		<SimpleData name="ตำบล">ม่วงตึ๊ด</SimpleData>
+		<SimpleData name="อำเภอ">ภูเพียง</SimpleData>
+		<SimpleData name="จังหวัด">น่าน</SimpleData>
+		<SimpleData name="พิกัด Lat">18.76517</SimpleData>
+		<SimpleData name="พิกัด Long">100.76939</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>100.76939,18.76517</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#warning_tower">
+		<SimpleData name="รหัส">TC80</SimpleData>
+		<SimpleData name="field_2">หอกระจายข่าว</SimpleData>
+		<SimpleData name="สถานี">ศาลาชุมชน หมู่ 2  บ้านร้องตอง </SimpleData>
+		<SimpleData name="ตำบล">ม่วงตึ๊ด</SimpleData>
+		<SimpleData name="อำเภอ">ภูเพียง</SimpleData>
+		<SimpleData name="จังหวัด">น่าน</SimpleData>
+		<SimpleData name="พิกัด Lat">18.755278</SimpleData>
+		<SimpleData name="พิกัด Long">100.77222</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>100.77222,18.755278</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#warning_tower">
+		<SimpleData name="รหัส">TC81</SimpleData>
+		<SimpleData name="field_2">หอกระจายข่าว</SimpleData>
+		<SimpleData name="สถานี">วัดม่วงตึ๊ด หมู่ 4   </SimpleData>
+		<SimpleData name="ตำบล">ม่วงตึ๊ด</SimpleData>
+		<SimpleData name="อำเภอ">ภูเพียง</SimpleData>
+		<SimpleData name="จังหวัด">น่าน</SimpleData>
+		<SimpleData name="พิกัด Lat">18.76356</SimpleData>
+		<SimpleData name="พิกัด Long">100.77234</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>100.77234,18.76356</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#warning_tower">
+		<SimpleData name="รหัส">TC82</SimpleData>
+		<SimpleData name="field_2">หอกระจายข่าว</SimpleData>
+		<SimpleData name="สถานี">ศูนย์บริการชุมชน หมู่ 5  </SimpleData>
+		<SimpleData name="ตำบล">ม่วงตึ๊ด</SimpleData>
+		<SimpleData name="อำเภอ">ภูเพียง</SimpleData>
+		<SimpleData name="จังหวัด">น่าน</SimpleData>
+		<SimpleData name="พิกัด Lat">18.766417</SimpleData>
+		<SimpleData name="พิกัด Long">100.77261</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>100.77261,18.766417</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#warning_tower">
+		<SimpleData name="รหัส">TC84</SimpleData>
+		<SimpleData name="field_2">หอกระจายข่าว</SimpleData>
+		<SimpleData name="สถานี">ศูนย์สาธารณสุขชุมชน บ้านนาอุดม หมู่ 5</SimpleData>
+		<SimpleData name="ตำบล">ศรีภูมิ</SimpleData>
+		<SimpleData name="อำเภอ">ท่าวังผา</SimpleData>
+		<SimpleData name="จังหวัด">น่าน</SimpleData>
+		<SimpleData name="พิกัด Lat">19.05276</SimpleData>
+		<SimpleData name="พิกัด Long">100.77228</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>100.77228,19.05276</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#warning_tower">
+		<SimpleData name="รหัส">TC85</SimpleData>
+		<SimpleData name="field_2">หอกระจายข่าว</SimpleData>
+		<SimpleData name="สถานี">ภายในวัดอัมพวัน หมู่ 1</SimpleData>
+		<SimpleData name="ตำบล">ศรีภูมิ</SimpleData>
+		<SimpleData name="อำเภอ">ท่าวังผา</SimpleData>
+		<SimpleData name="จังหวัด">น่าน</SimpleData>
+		<SimpleData name="พิกัด Lat">19.06766</SimpleData>
+		<SimpleData name="พิกัด Long">100.78855</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>100.78855,19.06766</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#warning_tower">
+		<SimpleData name="รหัส">TC86</SimpleData>
+		<SimpleData name="field_2">หอกระจายข่าว</SimpleData>
+		<SimpleData name="สถานี">วัดดอนตัน หมู่ 4  </SimpleData>
+		<SimpleData name="ตำบล">ศรีภูมิ</SimpleData>
+		<SimpleData name="อำเภอ">ท่าวังผา</SimpleData>
+		<SimpleData name="จังหวัด">น่าน</SimpleData>
+		<SimpleData name="พิกัด Lat">19.05431</SimpleData>
+		<SimpleData name="พิกัด Long">100.78127</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>100.78127,19.05431</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#warning_tower">
+		<SimpleData name="รหัส">TC87</SimpleData>
+		<SimpleData name="field_2">หอกระจายข่าว</SimpleData>
+		<SimpleData name="สถานี">โรงพยาบาลส่งเสริมสุขภาพตำบล บ้านคัวะ </SimpleData>
+		<SimpleData name="ตำบล">ศรีภูมิ</SimpleData>
+		<SimpleData name="อำเภอ">ท่าวังผา</SimpleData>
+		<SimpleData name="จังหวัด">น่าน</SimpleData>
+		<SimpleData name="พิกัด Lat">19.07725</SimpleData>
+		<SimpleData name="พิกัด Long">100.77561</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>100.77561,19.07725</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#warning_tower">
+		<SimpleData name="รหัส">TC89</SimpleData>
+		<SimpleData name="field_2">หอกระจายข่าว</SimpleData>
+		<SimpleData name="สถานี">วัดบ่อหลวง ม.1</SimpleData>
+		<SimpleData name="ตำบล">บ่อเกลือใต้</SimpleData>
+		<SimpleData name="อำเภอ">บ่อเกลือ</SimpleData>
+		<SimpleData name="จังหวัด">น่าน</SimpleData>
+		<SimpleData name="พิกัด Lat">19.14877</SimpleData>
+		<SimpleData name="พิกัด Long">101.1545</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>101.1545,19.14877</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#warning_tower">
+		<SimpleData name="รหัส">TC90</SimpleData>
+		<SimpleData name="field_2">หอกระจายข่าว</SimpleData>
+		<SimpleData name="สถานี">ที่ทำการผู้ใหญ่บ้าน บ้านนาขาม หมู่ 3</SimpleData>
+		<SimpleData name="ตำบล">บ่อเกลือใต้</SimpleData>
+		<SimpleData name="อำเภอ">บ่อเกลือ</SimpleData>
+		<SimpleData name="จังหวัด">น่าน</SimpleData>
+		<SimpleData name="พิกัด Lat">19.10011</SimpleData>
+		<SimpleData name="พิกัด Long">101.14772</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>101.14772,19.10011</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#warning_tower">
+		<SimpleData name="รหัส">TC91</SimpleData>
+		<SimpleData name="field_2">หอกระจายข่าว</SimpleData>
+		<SimpleData name="สถานี">ที่ทำการผู้ใหญ่บ้าน บ้านนาขวาง หมู่ 5</SimpleData>
+		<SimpleData name="ตำบล">บ่อเกลือใต้</SimpleData>
+		<SimpleData name="อำเภอ">บ่อเกลือ</SimpleData>
+		<SimpleData name="จังหวัด">น่าน</SimpleData>
+		<SimpleData name="พิกัด Lat">19.07506</SimpleData>
+		<SimpleData name="พิกัด Long">101.15942</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>101.15942,19.07506</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#warning_tower">
+		<SimpleData name="รหัส">TC92</SimpleData>
+		<SimpleData name="field_2">หอกระจายข่าว</SimpleData>
+		<SimpleData name="สถานี">หอประชุมหมู่บ้าน บ้านนาคอก หมู่ 6</SimpleData>
+		<SimpleData name="ตำบล">บ่อเกลือใต้</SimpleData>
+		<SimpleData name="อำเภอ">บ่อเกลือ</SimpleData>
+		<SimpleData name="จังหวัด">น่าน</SimpleData>
+		<SimpleData name="พิกัด Lat">19.11873</SimpleData>
+		<SimpleData name="พิกัด Long">101.14831</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>101.14831,19.11873</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#warning_tower">
+		<SimpleData name="รหัส">TC94</SimpleData>
+		<SimpleData name="field_2">หอกระจายข่าว</SimpleData>
+		<SimpleData name="สถานี">หอประชุมหมู่บ้าน บ้านหางทุ่ง หมู่ 3 </SimpleData>
+		<SimpleData name="ตำบล">นาไร่หลวง</SimpleData>
+		<SimpleData name="อำเภอ">สองแคว</SimpleData>
+		<SimpleData name="จังหวัด">น่าน</SimpleData>
+		<SimpleData name="พิกัด Lat">19.33417</SimpleData>
+		<SimpleData name="พิกัด Long">100.71097</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>100.71097,19.33417</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#warning_tower">
+		<SimpleData name="รหัส">TC95</SimpleData>
+		<SimpleData name="field_2">หอกระจายข่าว</SimpleData>
+		<SimpleData name="สถานี">หอประชุมหมู่บ้าน บ้านใหม่ หมู่ 4</SimpleData>
+		<SimpleData name="ตำบล">นาไร่หลวง</SimpleData>
+		<SimpleData name="อำเภอ">สองแคว</SimpleData>
+		<SimpleData name="จังหวัด">น่าน</SimpleData>
+		<SimpleData name="พิกัด Lat">19.35294</SimpleData>
+		<SimpleData name="พิกัด Long">100.70785</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>100.70785,19.35294</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#warning_tower">
+		<SimpleData name="รหัส">TC96</SimpleData>
+		<SimpleData name="field_2">หอกระจายข่าว</SimpleData>
+		<SimpleData name="สถานี">หอประชุมหมู่บ้าน บ้านสองแคว หมู่ 5</SimpleData>
+		<SimpleData name="ตำบล">นาไร่หลวง</SimpleData>
+		<SimpleData name="อำเภอ">สองแคว</SimpleData>
+		<SimpleData name="จังหวัด">น่าน</SimpleData>
+		<SimpleData name="พิกัด Lat">19.35977</SimpleData>
+		<SimpleData name="พิกัด Long">100.70341</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>100.70341,19.35977</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#warning_tower">
+		<SimpleData name="รหัส">TC97</SimpleData>
+		<SimpleData name="field_2">หอกระจายข่าว</SimpleData>
+		<SimpleData name="สถานี">หอประชุมหมู่บ้าน บ้านปางไฮ หมู่ 7 </SimpleData>
+		<SimpleData name="ตำบล">นาไร่หลวง</SimpleData>
+		<SimpleData name="อำเภอ">สองแคว</SimpleData>
+		<SimpleData name="จังหวัด">น่าน</SimpleData>
+		<SimpleData name="พิกัด Lat">19.38407</SimpleData>
+		<SimpleData name="พิกัด Long">100.69662</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>100.69662,19.38407</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#warning_tower">
+		<SimpleData name="รหัส">TC99</SimpleData>
+		<SimpleData name="field_2">หอกระจายข่าว</SimpleData>
+		<SimpleData name="สถานี">อาคารเอนกประสงค์ บ้านภูคำ หมู่ 3</SimpleData>
+		<SimpleData name="ตำบล">งอบ</SimpleData>
+		<SimpleData name="อำเภอ">ทุ่งช้าง</SimpleData>
+		<SimpleData name="จังหวัด">น่าน</SimpleData>
+		<SimpleData name="พิกัด Lat">19.48389</SimpleData>
+		<SimpleData name="พิกัด Long">100.85967</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>100.85967,19.48389</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#warning_tower">
+		<SimpleData name="รหัส">TD00</SimpleData>
+		<SimpleData name="field_2">หอกระจายข่าว</SimpleData>
+		<SimpleData name="สถานี">ที่ทำการผู้ใหญ่บ้าน บ้านน้ำลาด หมู่ 6</SimpleData>
+		<SimpleData name="ตำบล">งอบ</SimpleData>
+		<SimpleData name="อำเภอ">ทุ่งช้าง</SimpleData>
+		<SimpleData name="จังหวัด">น่าน</SimpleData>
+		<SimpleData name="พิกัด Lat">19.50267</SimpleData>
+		<SimpleData name="พิกัด Long">100.91204</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>100.91204,19.50267</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#warning_tower">
+		<SimpleData name="รหัส">TD01</SimpleData>
+		<SimpleData name="field_2">หอกระจายข่าว</SimpleData>
+		<SimpleData name="สถานี">อาคารเอนกประสงค์ บ้านทุ่งสุน หมู่ 4</SimpleData>
+		<SimpleData name="ตำบล">งอบ</SimpleData>
+		<SimpleData name="อำเภอ">ทุ่งช้าง</SimpleData>
+		<SimpleData name="จังหวัด">น่าน</SimpleData>
+		<SimpleData name="พิกัด Lat">19.47019</SimpleData>
+		<SimpleData name="พิกัด Long">100.89503</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>100.89503,19.47019</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#warning_tower">
+		<SimpleData name="รหัส">TD02</SimpleData>
+		<SimpleData name="field_2">หอกระจายข่าว</SimpleData>
+		<SimpleData name="สถานี">อาคารเอนกประสงค์ หมู่ 5</SimpleData>
+		<SimpleData name="ตำบล">งอบ</SimpleData>
+		<SimpleData name="อำเภอ">ทุ่งช้าง</SimpleData>
+		<SimpleData name="จังหวัด">น่าน</SimpleData>
+		<SimpleData name="พิกัด Lat">19.48501</SimpleData>
+		<SimpleData name="พิกัด Long">100.89842</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>100.89842,19.48501</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#warning_tower">
+		<SimpleData name="รหัส">TD04</SimpleData>
+		<SimpleData name="field_2">หอกระจายข่าว</SimpleData>
+		<SimpleData name="สถานี">ที่ทำการกองทุนหมู่บ้านไร่ไทรงาม หมู่ 2</SimpleData>
+		<SimpleData name="ตำบล">ปอน</SimpleData>
+		<SimpleData name="อำเภอ">ทุ่งช้าง</SimpleData>
+		<SimpleData name="จังหวัด">น่าน</SimpleData>
+		<SimpleData name="พิกัด Lat">19.55808</SimpleData>
+		<SimpleData name="พิกัด Long">100.92298</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>100.92298,19.55808</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#warning_tower">
+		<SimpleData name="รหัส">TD05</SimpleData>
+		<SimpleData name="field_2">หอกระจายข่าว</SimpleData>
+		<SimpleData name="สถานี">หอประชุมหมู่บ้าน บ้านใหม่ หมู่ 5</SimpleData>
+		<SimpleData name="ตำบล">ปอน</SimpleData>
+		<SimpleData name="อำเภอ">ทุ่งช้าง</SimpleData>
+		<SimpleData name="จังหวัด">น่าน</SimpleData>
+		<SimpleData name="พิกัด Lat">19.52235</SimpleData>
+		<SimpleData name="พิกัด Long">100.92918</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>100.92918,19.52235</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#warning_tower">
+		<SimpleData name="รหัส">TD06</SimpleData>
+		<SimpleData name="field_2">หอกระจายข่าว</SimpleData>
+		<SimpleData name="สถานี">หอประชุมหมู่บ้าน บ้านปอน หมู่ 6</SimpleData>
+		<SimpleData name="ตำบล">ปอน</SimpleData>
+		<SimpleData name="อำเภอ">ทุ่งช้าง</SimpleData>
+		<SimpleData name="จังหวัด">น่าน</SimpleData>
+		<SimpleData name="พิกัด Lat">19.52118</SimpleData>
+		<SimpleData name="พิกัด Long">100.92492</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>100.92492,19.52118</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#warning_tower">
+		<SimpleData name="รหัส">TD07</SimpleData>
+		<SimpleData name="field_2">หอกระจายข่าว</SimpleData>
+		<SimpleData name="สถานี">หอประชุมหมู่บ้าน บ้านป่าเปือย หมู่ 7</SimpleData>
+		<SimpleData name="ตำบล">ปอน</SimpleData>
+		<SimpleData name="อำเภอ">ทุ่งช้าง</SimpleData>
+		<SimpleData name="จังหวัด">น่าน</SimpleData>
+		<SimpleData name="พิกัด Lat">19.51614</SimpleData>
+		<SimpleData name="พิกัด Long">100.92771</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>100.92771,19.51614</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#warning_tower">
+		<SimpleData name="รหัส">TH13</SimpleData>
+		<SimpleData name="field_2">หอกระจายข่าว</SimpleData>
+		<SimpleData name="สถานี">วัดพวงพยอม</SimpleData>
+		<SimpleData name="ตำบล">ในเวียง</SimpleData>
+		<SimpleData name="อำเภอ">เมืองน่าน</SimpleData>
+		<SimpleData name="จังหวัด">น่าน</SimpleData>
+		<SimpleData name="พิกัด Lat">18.77171</SimpleData>
+		<SimpleData name="พิกัด Long">100.76605</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>100.76605,18.77171</coordinates></Point>
+  </Placemark>
+</Folder>
+</Document></kml>
